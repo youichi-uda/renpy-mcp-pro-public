@@ -2,7 +2,7 @@
 
 MCP server and visual development tools for [Ren'Py](https://www.renpy.org/) visual novel engine.
 
-**60 tools in 10 categories** — preview scenes, analyze story flow, manage translations, refactor characters, and control the running game through natural language or your browser.
+**61 tools in 11 categories** — preview scenes, analyze story flow, manage translations, refactor characters, and control the running game through natural language or your browser.
 
 ## Screenshots
 
