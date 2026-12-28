@@ -93,9 +93,9 @@ See the full [Installation Guide](https://renpy-mcp.abyo.net/) for details.
 ## Links
 
 - **Website:** https://renpy-mcp.abyo.net/
-- **itch.io:** https://y1uda.itch.io/renpy-mcp ($15)
+- **itch.io:** https://y1uda.itch.io/renpy-mcp ($5)
 - **Discord:** https://discord.gg/YtzTJgQgJD
 
 ## License
 
-Commercial software. See [itch.io](https://y1uda.itch.io/renpy-mcp) for purchasing.
+Commercial software, $5 once on [itch.io](https://y1uda.itch.io/renpy-mcp). Use it on any number of your own computers and for any number of projects, personal or commercial. All future updates are included.
